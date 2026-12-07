@@ -6,10 +6,12 @@ import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.padding
 import androidx.compose.material3.Button
+import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.platform.LocalContext
+import androidx.compose.ui.tooling.preview.Preview
 import androidx.compose.ui.unit.dp
 
 @Composable
@@ -25,8 +27,21 @@ fun ReviewComposeScreen() {
             Text("Jetpack Compose")
         }
         Button(onClick = {
-            Toast.makeText(context, "Tombol Compose diklik",
-                Toast.LENGTH_SHORT).show()
-        }) { Text("Coba Tombol") }
+            Toast.makeText(
+                context,
+                "Tombol Compose diklik",
+                Toast.LENGTH_SHORT
+            ).show()
+        }) {
+            Text("Coba Tombol")
+        }
+    }
+}
+
+@Preview(showBackground = true)
+@Composable
+fun PreviewReviewCompose() {
+    MaterialTheme {
+        ReviewComposeScreen()
     }
 }
